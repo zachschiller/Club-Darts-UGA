@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Events | Club Darts at UGA</title>
+  <meta name="description" content="Club nights, tournaments, and other Club Darts at UGA events.">
+  <meta property="og:title" content="Events | Club Darts at UGA">
+  <meta property="og:description" content="Club nights, tournaments, and other Club Darts at UGA events.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#BA0C2F">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announce" data-announcement hidden>
+    <div class="wrap"><p></p></div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">
+        <img src="assets/club-darts-at-uga-logo.png" alt="Club Darts at UGA home" width="200" height="54">
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-btn__bars" aria-hidden="true"></span>Menu
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="about.html">About</a>
+        <a href="events.html" aria-current="page">Events</a>
+        <a href="play.html">Play</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn--primary" href="join.html">Join the club</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head is-dark">
+      <div class="wrap">
+        <h1 class="display">Events</h1>
+        <p class="lead">Club nights, tournaments, and socials. The club calendar below has everything that&rsquo;s coming up.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <div class="scoreboard is-dark">
+          <h2>Coming up</h2>
+          <ol class="fixtures" data-events></ol>
+        </div>
+        <div class="card">
+          <h2>Club nights</h2>
+          <dl class="facts">
+            <div><dt>When</dt><dd data-club="meeting.when"></dd></div>
+            <div><dt>Where</dt><dd data-club="meeting.where"></dd></div>
+            <div><dt>Bring</dt><dd data-club="meeting.bring"></dd></div>
+          </dl>
+          <p class="note">Want an event added? Email <span data-email></span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Club calendar</h2>
+          <p class="muted">Every club event in one place. Add it to your own calendar from here.</p>
+        </div>
+        <div class="embed embed--calendar" data-calendar>
+          <div class="embed-ph">
+            <h3>The club&rsquo;s Google Calendar goes here</h3>
+            <p>Once the club has a Google account, make a public calendar and paste its embed link into <code>googleCalendarEmbedUrl</code> in <code>club-info.js</code>. The steps are in README.md.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/club-darts-at-uga-logo.png" alt="Club Darts at UGA" width="240" height="65">
+          <p>A student-run darts club at the University of Georgia.</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="play.html">Dart game</a></li>
+            <li><a href="join.html">Join the club</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Get in touch</h2>
+          <ul class="footer__links">
+            <li data-email></li>
+            <li data-instagram></li>
+            <li data-groupme data-label="GroupMe"></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__fine">
+        <p>&copy; <span data-year>2026</span> Club Darts at UGA</p>
+        <p>Run by students. Not an official University of Georgia website.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="club-info.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

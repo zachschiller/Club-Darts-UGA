@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About | Club Darts at UGA</title>
+  <meta name="description" content="Who we are, how a dartboard scores, and the officers who run Club Darts at UGA.">
+  <meta property="og:title" content="About | Club Darts at UGA">
+  <meta property="og:description" content="Who we are, how a dartboard scores, and the officers who run Club Darts at UGA.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#BA0C2F">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announce" data-announcement hidden>
+    <div class="wrap"><p></p></div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">
+        <img src="assets/club-darts-at-uga-logo.png" alt="Club Darts at UGA home" width="200" height="54">
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-btn__bars" aria-hidden="true"></span>Menu
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="about.html" aria-current="page">About</a>
+        <a href="events.html">Events</a>
+        <a href="play.html">Play</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn--primary" href="join.html">Join the club</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head is-dark">
+      <div class="wrap">
+        <h1 class="display">About the club</h1>
+        <p class="lead">Club Darts at UGA started in <span data-club="foundedYear"></span>. We&rsquo;re growing the club, getting more students throwing, and working toward competing against other schools.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap guide">
+        <img src="assets/dartboard.svg" alt="A regulation dartboard showing the numbers 1 to 20, the double and treble rings, and the bull." width="420" height="420">
+        <div>
+          <h2>Darts 101</h2>
+          <p class="lead muted">New to the game? Here&rsquo;s how a dartboard scores.</p>
+          <ul class="rules">
+            <li><strong>Each wedge scores its number.</strong> Land in the 20 wedge and you get 20.</li>
+            <li><strong>The thin outer ring is a double.</strong> It scores twice the number.</li>
+            <li><strong>The thin middle ring is a treble.</strong> A treble 20 scores 60, the most one dart can get.</li>
+            <li><strong>The bull is in the middle.</strong> The ring around it is the outer bull (25), and the red center is the bullseye (50).</li>
+            <li><strong>A turn is three darts.</strong> The best possible turn is 180: three treble 20s.</li>
+            <li><strong>In 301 and 501, you count down to exactly zero.</strong> Your last dart has to land in a double or the bullseye.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Club officers</h2>
+        </div>
+        <ul class="officers" data-officers></ul>
+      </div>
+    </section>
+
+    <section class="section section--slate is-dark">
+      <div class="wrap cta-band">
+        <div>
+          <h2>Come throw with us</h2>
+          <p class="lead muted note">Club nights are the easiest way to meet everyone.</p>
+        </div>
+        <div class="cta-band__actions">
+          <a class="btn btn--primary" href="join.html">Join the club</a>
+          <a class="btn btn--ghost" href="events.html">See events</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/club-darts-at-uga-logo.png" alt="Club Darts at UGA" width="240" height="65">
+          <p>A student-run darts club at the University of Georgia.</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="play.html">Dart game</a></li>
+            <li><a href="join.html">Join the club</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Get in touch</h2>
+          <ul class="footer__links">
+            <li data-email></li>
+            <li data-instagram></li>
+            <li data-groupme data-label="GroupMe"></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__fine">
+        <p>&copy; <span data-year>2026</span> Club Darts at UGA</p>
+        <p>Run by students. Not an official University of Georgia website.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="club-info.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

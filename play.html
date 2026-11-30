@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dart game | Club Darts at UGA</title>
+  <meta name="description" content="Play darts in your browser: a nine-dart challenge or 301, scored like a real board.">
+  <meta property="og:title" content="Dart game | Club Darts at UGA">
+  <meta property="og:description" content="Play darts in your browser: a nine-dart challenge or 301, scored like a real board.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#BA0C2F">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announce" data-announcement hidden>
+    <div class="wrap"><p></p></div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">
+        <img src="assets/club-darts-at-uga-logo.png" alt="Club Darts at UGA home" width="200" height="54">
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-btn__bars" aria-hidden="true"></span>Menu
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="play.html" aria-current="page">Play</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn--primary" href="join.html">Join the club</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head is-dark">
+      <div class="wrap">
+        <h1 class="display">Dart game</h1>
+        <p class="lead">Stop the moving lines to aim. The board scores just like the real thing.</p>
+      </div>
+    </section>
+
+    <section class="section section--slate is-dark">
+      <div class="wrap game" id="dart-game">
+        <div class="game__stage">
+          <canvas class="game__canvas" width="600" height="600" tabindex="0" role="img"
+                  aria-label="Dartboard. Use the Aim button, or press Space or Enter, to aim and throw."></canvas>
+          <div class="game__controls">
+            <button class="btn btn--primary game__throw" type="button" data-throw>Aim</button>
+            <p class="game__hint" data-hint></p>
+          </div>
+        </div>
+
+        <div class="chalkboard">
+          <p class="seg__label" id="game-label">Game</p>
+          <div class="seg" role="radiogroup" aria-labelledby="game-label">
+            <input type="radio" id="mode-nine" name="mode" value="nine"><label for="mode-nine">Nine-dart challenge</label>
+            <input type="radio" id="mode-301" name="mode" value="301"><label for="mode-301">301</label>
+          </div>
+          <p class="seg__label" id="speed-label">Speed</p>
+          <div class="seg" role="radiogroup" aria-labelledby="speed-label">
+            <input type="radio" id="speed-casual" name="speed" value="casual"><label for="speed-casual">Casual</label>
+            <input type="radio" id="speed-pro" name="speed" value="pro"><label for="speed-pro">Pro</label>
+          </div>
+          <p class="game__rules muted" data-rules></p>
+
+          <div class="tally">
+            <div>
+              <div class="tally__big" data-big>0</div>
+              <div class="tally__label" data-big-label>Score</div>
+            </div>
+            <div class="tally__side" data-side></div>
+          </div>
+          <div class="turn" data-turn role="group" aria-label="This turn">
+            <span class="turn__dart"></span><span class="turn__dart"></span><span class="turn__dart"></span>
+          </div>
+          <p class="turn__total" data-turn-total></p>
+          <ol class="history" data-history></ol>
+          <div class="game__msg" data-msg></div>
+          <p class="game__best" data-best></p>
+          <p class="visually-hidden" aria-live="polite" data-live></p>
+        </div>
+      </div>
+      <div class="wrap">
+        <p class="game__key">On a computer, press Space to aim and throw. Pro speed moves the lines faster and adds a little hand wobble, like a real throw.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/club-darts-at-uga-logo.png" alt="Club Darts at UGA" width="240" height="65">
+          <p>A student-run darts club at the University of Georgia.</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="play.html">Dart game</a></li>
+            <li><a href="join.html">Join the club</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Get in touch</h2>
+          <ul class="footer__links">
+            <li data-email></li>
+            <li data-instagram></li>
+            <li data-groupme data-label="GroupMe"></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__fine">
+        <p>&copy; <span data-year>2026</span> Club Darts at UGA</p>
+        <p>Run by students. Not an official University of Georgia website.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="club-info.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

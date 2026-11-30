@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Join | Club Darts at UGA</title>
+  <meta name="description" content="How to join Club Darts at UGA: fill out the interest form, join the group chat, and come to a club night.">
+  <meta property="og:title" content="Join | Club Darts at UGA">
+  <meta property="og:description" content="How to join Club Darts at UGA: fill out the interest form, join the group chat, and come to a club night.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#BA0C2F">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announce" data-announcement hidden>
+    <div class="wrap"><p></p></div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">
+        <img src="assets/club-darts-at-uga-logo.png" alt="Club Darts at UGA home" width="200" height="54">
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-btn__bars" aria-hidden="true"></span>Menu
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="play.html">Play</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn--primary" href="join.html" aria-current="page">Join the club</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head is-dark">
+      <div class="wrap">
+        <h1 class="display">Join the club</h1>
+        <p class="lead">Three steps, and the first one takes about a minute.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <ol class="steps">
+          <li>
+            <h3>Fill out the interest form</h3>
+            <p>The form is <a href="#interest-form">just below</a>. We&rsquo;ll use it to keep you posted.</p>
+          </li>
+          <li>
+            <h3>Join the group chat</h3>
+            <p>Club nights and last-minute changes get posted there. <span data-groupme data-label="Join the GroupMe"></span></p>
+          </li>
+          <li>
+            <h3>Come to a club night</h3>
+            <p data-meeting-line></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="interest-form">
+      <div class="wrap split">
+        <div>
+          <h2>Interest form</h2>
+          <div class="embed embed--form" data-form>
+            <div class="embed-ph">
+              <h3>The interest form goes here</h3>
+              <p>It will ask for:</p>
+              <ul>
+                <li>Name</li>
+                <li>UGA email</li>
+                <li>Year</li>
+                <li>How much darts you&rsquo;ve played</li>
+                <li>How you heard about the club</li>
+              </ul>
+              <p class="note">Build it in Google Forms, then paste its embed link into <code>googleFormEmbedUrl</code> in <code>club-info.js</code>.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h2>Dues</h2>
+          <dl class="facts">
+            <div><dt>Cost</dt><dd><span data-club="dues.amount"></span> <span data-club="dues.period"></span></dd></div>
+            <div><dt>Covers</dt><dd data-club="dues.covers"></dd></div>
+            <div><dt>How to pay</dt><dd data-club="dues.howToPay"></dd></div>
+          </dl>
+          <p class="note">Questions about dues? Email <span data-email></span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Questions</h2>
+        </div>
+        <div class="faq" data-faq></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/club-darts-at-uga-logo.png" alt="Club Darts at UGA" width="240" height="65">
+          <p>A student-run darts club at the University of Georgia.</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="play.html">Dart game</a></li>
+            <li><a href="join.html">Join the club</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Get in touch</h2>
+          <ul class="footer__links">
+            <li data-email></li>
+            <li data-instagram></li>
+            <li data-groupme data-label="GroupMe"></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__fine">
+        <p>&copy; <span data-year>2026</span> Club Darts at UGA</p>
+        <p>Run by students. Not an official University of Georgia website.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="club-info.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

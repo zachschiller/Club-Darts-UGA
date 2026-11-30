@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Club Darts at UGA</title>
+  <meta name="description" content="Club Darts at UGA is a student-run darts club at the University of Georgia. Find club nights, events, and how to join.">
+  <meta property="og:title" content="Club Darts at UGA">
+  <meta property="og:description" content="Club Darts at UGA is a student-run darts club at the University of Georgia. Find club nights, events, and how to join.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#BA0C2F">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announce" data-announcement hidden>
+    <div class="wrap"><p></p></div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">
+        <img src="assets/club-darts-at-uga-logo.png" alt="Club Darts at UGA home" width="200" height="54">
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-btn__bars" aria-hidden="true"></span>Menu
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="play.html">Play</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn--primary" href="join.html">Join the club</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero is-dark">
+      <div class="wrap hero__grid">
+        <div>
+          <h1 class="display">Step up to the oche.</h1>
+          <p class="lead hero__lead">Club Darts at UGA is a student club for anyone who wants to throw darts, meet people, and get better at the game.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="join.html">Join the club</a>
+            <a class="btn btn--ghost" href="play.html">Play the dart game</a>
+          </div>
+        </div>
+        <div class="hero__board">
+          <img src="assets/hero-board.svg" alt="A dartboard with three darts in the treble 20, the 180 every player chases." width="480" height="480">
+          <p class="hero__note" aria-hidden="true">180!<svg viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 32 2, 74 3, 117 7" fill="none" stroke="#F2F0E8" stroke-width="3.5" stroke-linecap="round"/></svg></p>
+        </div>
+      </div>
+      <div class="wrap oche">
+        <div class="oche__line" aria-hidden="true">
+          <span class="oche__bar"></span>
+          <span class="oche__dim"><span>7&prime; 9&frac14;&Prime;</span></span>
+        </div>
+        <p class="oche__label">The oche is the line you throw from. On a steel-tip board it's 7 feet 9&frac14; inches from the board.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <div class="card">
+          <h2>Club nights</h2>
+          <dl class="facts">
+            <div><dt>When</dt><dd data-club="meeting.when"></dd></div>
+            <div><dt>Where</dt><dd data-club="meeting.where"></dd></div>
+            <div><dt>Bring</dt><dd data-club="meeting.bring"></dd></div>
+          </dl>
+          <a class="btn btn--ghost" href="events.html">See all events</a>
+        </div>
+        <div>
+          <h2>What we do</h2>
+          <div class="pillars">
+            <div class="pillar">
+              <h3>Throw at club nights</h3>
+              <p>Grab a board, play a few games, and meet other students who like darts.</p>
+            </div>
+            <div class="pillar">
+              <h3>Learn the game</h3>
+              <p>Never played? Members can show you how to throw and keep score.</p>
+            </div>
+            <div class="pillar">
+              <h3>Take on other schools</h3>
+              <p>We're working toward matches against darts clubs at other colleges.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="wrap teaser">
+        <img src="assets/dartboard.svg" alt="" width="300" height="300">
+        <div>
+          <h2>Practice before club night</h2>
+          <p class="lead muted">Our dart game scores like a real board. Stop the moving lines to aim, chase a 180, or try to finish 301 on a double.</p>
+          <a class="btn btn--primary" href="play.html">Play the dart game</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--slate is-dark">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Three darts to join</h2>
+          <p class="lead muted">A turn in darts is three throws. Joining the club takes three steps.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Fill out the interest form</h3>
+            <p>It takes about a minute and keeps you in the loop.</p>
+          </li>
+          <li>
+            <h3>Join the group chat</h3>
+            <p>Club nights and last-minute changes get posted there.</p>
+          </li>
+          <li>
+            <h3>Come to a club night</h3>
+            <p data-meeting-line></p>
+          </li>
+        </ol>
+        <div class="steps__cta"><a class="btn btn--primary" href="join.html">Join the club</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/club-darts-at-uga-logo.png" alt="Club Darts at UGA" width="240" height="65">
+          <p>A student-run darts club at the University of Georgia.</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="play.html">Dart game</a></li>
+            <li><a href="join.html">Join the club</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Get in touch</h2>
+          <ul class="footer__links">
+            <li data-email></li>
+            <li data-instagram></li>
+            <li data-groupme data-label="GroupMe"></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__fine">
+        <p>&copy; <span data-year>2026</span> Club Darts at UGA</p>
+        <p>Run by students. Not an official University of Georgia website.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="club-info.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
